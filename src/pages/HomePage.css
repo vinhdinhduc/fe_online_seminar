@@ -1,0 +1,31 @@
+.home-page {
+  overflow: hidden;
+}
+
+.home-page__hero {
+  position: relative;
+}
+
+.home-page__hero-circles {
+  pointer-events: none;
+}
+
+.home-page__hero-circle {
+  border-style: solid;
+}
+
+.home-page__search-form {
+  align-items: stretch;
+}
+
+.home-page__conference-grid {
+  align-items: stretch;
+}
+
+.home-page__conference-card {
+  height: 100%;
+}
+
+.home-page__cta-actions {
+  flex-wrap: wrap;
+}

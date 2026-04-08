@@ -1,0 +1,63 @@
+.org-conference-form-page {
+  width: 100%;
+  animation: slide-up 0.5s ease-out;
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.org-conference-form-page .card {
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+  border-radius: 1.25rem;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  transition: box-shadow 0.3s ease;
+}
+
+.org-conference-form-page .card:hover {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+}
+
+.org-conference-form-page .bg-primary-50 {
+  background: linear-gradient(135deg, var(--tw-color-primary-50), white);
+  border-color: var(--tw-color-primary-400);
+  box-shadow: 0 4px 6px -1px rgba(31, 78, 121, 0.1);
+  transform: translateY(-2px);
+}
+
+.org-conference-form-page .flex-1.flex.items-center.gap-2.p-3 {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.org-conference-form-page .input {
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.org-conference-form-page .input:focus {
+  box-shadow: 0 0 0 4px rgba(31, 78, 121, 0.1);
+  background-color: white;
+}
+
+.org-conference-form-page .btn-secondary {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+}
+
+.org-conference-form-page .btn-secondary:hover {
+  background-color: #f9fafb;
+  border-color: #d1d5db;
+}
+
+/* Stepper animations */
+.org-conference-form-page .w-8.h-8 {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.org-conference-form-page .bg-primary-500 {
+  box-shadow: 0 0 0 4px rgba(31, 78, 121, 0.2);
+}
+
+.org-conference-form-page .bg-success {
+  background-color: #10b981;
+}

@@ -1,0 +1,7 @@
+.admin-dashboard-page {
+  width: 100%;
+}
+
+.admin-dashboard-page__charts {
+  align-items: stretch;
+}

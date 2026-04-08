@@ -1,0 +1,7 @@
+.not-found-page {
+  min-height: 100dvh;
+}
+
+.not-found-page__content {
+  max-width: 520px;
+}

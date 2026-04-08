@@ -1,0 +1,12 @@
+.verify-email-page {
+  width: 100%;
+}
+
+.verify-email-page__content {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.verify-email-page__icon {
+  margin-inline: auto;
+}

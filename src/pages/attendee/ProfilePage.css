@@ -1,0 +1,7 @@
+.profile-page {
+  width: 100%;
+}
+
+.profile-page__tabs {
+  overflow-x: auto;
+}

@@ -1,0 +1,7 @@
+.my-certificates-page {
+  width: 100%;
+}
+
+.my-certificates-page__grid {
+  align-items: stretch;
+}

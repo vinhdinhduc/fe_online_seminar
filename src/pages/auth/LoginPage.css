@@ -1,0 +1,11 @@
+.login-page {
+  width: 100%;
+}
+
+.login-page__error {
+  border-left: 3px solid rgb(239 68 68);
+}
+
+.login-page__submit {
+  letter-spacing: 0.01em;
+}

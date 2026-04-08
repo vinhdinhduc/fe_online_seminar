@@ -1,0 +1,7 @@
+.org-registrations-page {
+  width: 100%;
+}
+
+.org-registrations-page__table {
+  overflow-x: auto;
+}

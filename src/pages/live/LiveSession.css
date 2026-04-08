@@ -1,0 +1,13 @@
+.live-session-page {
+  min-height: 100dvh;
+}
+
+.live-session-page__sidebar {
+  min-width: 0;
+}
+
+@media (min-width: 1024px) {
+  .live-session-page__sidebar {
+    min-width: 360px;
+  }
+}

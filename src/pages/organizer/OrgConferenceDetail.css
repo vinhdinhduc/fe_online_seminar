@@ -1,0 +1,7 @@
+.org-conference-detail-page {
+  width: 100%;
+}
+
+.org-conference-detail-page__tabs {
+  overflow-x: auto;
+}

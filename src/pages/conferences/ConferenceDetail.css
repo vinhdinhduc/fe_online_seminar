@@ -1,0 +1,12 @@
+.conference-detail-page {
+  min-height: 60vh;
+}
+
+.conference-detail-page__tabs {
+  overflow-x: auto;
+}
+
+.conference-detail-page__sidebar {
+  position: sticky;
+  top: 1rem;
+}

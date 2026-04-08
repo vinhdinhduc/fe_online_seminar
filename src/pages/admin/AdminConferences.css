@@ -1,0 +1,7 @@
+.admin-conferences-page {
+  width: 100%;
+}
+
+.admin-conferences-page__table {
+  overflow-x: auto;
+}

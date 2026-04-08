@@ -1,0 +1,7 @@
+.org-sessions-page {
+  width: 100%;
+}
+
+.org-sessions-page__list {
+  align-items: stretch;
+}

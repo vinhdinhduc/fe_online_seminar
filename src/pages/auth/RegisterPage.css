@@ -1,0 +1,11 @@
+.register-page {
+  width: 100%;
+}
+
+.register-page__error {
+  border-left: 3px solid rgb(239 68 68);
+}
+
+.register-page__role-option {
+  min-height: 84px;
+}

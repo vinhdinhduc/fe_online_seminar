@@ -1,0 +1,19 @@
+.conference-list-page {
+  min-height: 60vh;
+}
+
+.conference-list-page__filters {
+  position: relative;
+}
+
+.conference-list-page__grid {
+  align-items: stretch;
+}
+
+.conference-list-page__card {
+  height: 100%;
+}
+
+.conference-list-page__result-count {
+  letter-spacing: 0.01em;
+}

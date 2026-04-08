@@ -1,0 +1,7 @@
+.org-dashboard-page {
+  width: 100%;
+}
+
+.org-dashboard-page__kpi-grid {
+  align-items: stretch;
+}
